@@ -1,0 +1,87 @@
+		Bulking Phase
+Non-Vegetarian
+
+Goal: Calorie surplus for muscle growth.
+
+Meals: 5-6 meals a day.
+
+Breakfast: Oats cooked with milk, topped with nuts and honey or a protein shake with banana.
+Lunch: Chicken biryani with raita and a side of mixed salad.
+Snacks: Greek yogurt with fruits or roasted chana (gram).
+Dinner: Grilled fish or chicken curry with brown rice and palak (spinach) sabzi.
+
+Fats: Include healthy fats like ghee, nuts, and avocados.
+Hydration: Drink plenty of water throughout the day.
+
+Vegetarian
+
+Goal: Calorie surplus for muscle growth.
+
+Meals: 5-6 meals a day.
+Breakfast: Poha or upma with peanuts and vegetables.
+Lunch: Paneer bhurji with whole wheat roti and dal (lentils).
+Snacks: Greek yogurt with fruits or a smoothie with banana and spinach.
+Dinner: Chole (chickpeas) with brown rice and mixed vegetable sabzi.
+
+Fats: Include healthy fats like ghee, nuts, and avocados.
+Hydration: Drink plenty of water throughout the day.
+
+
+		Cutting Phase
+Non-Vegetarian
+
+Goal: Calorie deficit to reduce body fat while maintaining muscle.
+
+Meals: 4-5 smaller meals.
+
+Breakfast: Scrambled eggs with tomatoes and spinach.
+Lunch: Grilled chicken or fish with a large salad (cucumber, tomato, and lettuce) dressed with lemon juice.
+Snacks: Fresh fruit (like apples or oranges) or raw vegetables with yogurt dip.
+Dinner: Tandoori chicken or fish with sautéed mixed vegetables.
+
+Avoid: Limit fried foods, sugars, and unhealthy fats.
+Hydration: Stay hydrated; consider green tea or herbal tea.
+
+Vegetarian
+
+Goal: Calorie deficit to reduce body fat while maintaining muscle.
+
+Meals: 4-5 smaller meals.
+
+Breakfast: Vegetable omelet made with egg whites or besan (gram flour) chilla.
+Lunch: Quinoa or brown rice with rajma (kidney beans) and salad.
+Snacks: Fresh fruit (like guava or papaya) or raw vegetables with hummus.
+Dinner: Palak paneer with roti and a side of mixed vegetables.
+
+Avoid: Limit fried foods, sugars, and unhealthy fats.
+Hydration: Stay hydrated; consider green tea or herbal tea.
+
+	
+		Maintenance Phase
+Non-Vegetarian
+
+Goal: Maintain weight and support overall health.
+
+Meals: 4-5 balanced meals per day.
+
+Breakfast: Whole grain toast with avocado and boiled eggs or a vegetable sandwich.
+Lunch: Chicken or fish curry with brown rice and a side of seasonal vegetables.
+Snacks: Nuts or a protein shake.
+Dinner: Dal (lentils) with whole wheat roti and a side of mixed vegetable sabzi.
+
+Portions: Adjust based on activity level.
+Hydration: Ensure adequate water intake throughout the day.
+
+Vegetarian
+
+Goal: Maintain weight and support overall health.
+
+Meals: 4-5 balanced meals per day.
+
+Breakfast: Whole grain toast with avocado and scrambled eggs or besan chilla.
+Lunch: Vegetable biryani with raita or a chickpea salad.
+Snacks: Nuts or a smoothie with protein powder.
+Dinner: Mixed dal with brown rice and a side of vegetable curry.
+
+Portions: Adjust based on activity level.
+Hydration: Ensure adequate water intake throughout the day.
